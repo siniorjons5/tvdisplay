@@ -1,0 +1,6 @@
+{
+  "name": "TV Display Host",
+  "description": "Interactive simulator, architecture blueprint, and complete downloadable .NET 8 WPF Phase 1 project for TV Display Host.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
