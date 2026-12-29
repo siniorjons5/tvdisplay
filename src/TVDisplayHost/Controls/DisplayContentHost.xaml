@@ -1,0 +1,9 @@
+<UserControl x:Class="TVDisplayHost.Controls.DisplayContentHost"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#080C14"
+             ClipToBounds="True">
+    <Grid x:Name="HostRoot">
+        <ContentPresenter x:Name="ActiveContentPresenter" />
+    </Grid>
+</UserControl>

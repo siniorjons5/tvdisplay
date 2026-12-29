@@ -311,16 +311,17 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore TVDisplayHost.sln --runtime win-x64
+        run: dotnet restore src/TVDisplayHost/TVDisplayHost.csproj --runtime win-x64
 
       - name: Build Release (x64)
-        run: dotnet build TVDisplayHost.sln --configuration Release --no-restore -p:Platform=x64
+        run: dotnet build src/TVDisplayHost/TVDisplayHost.csproj --configuration Release --runtime win-x64 -p:Platform=x64 --no-restore
 
       - name: Publish self-contained single-file EXE
         run: >
           dotnet publish src/TVDisplayHost/TVDisplayHost.csproj
           --configuration Release
           --runtime win-x64
+          -p:Platform=x64
           --self-contained true
           -p:PublishSingleFile=true
           -p:IncludeNativeLibrariesForSelfExtract=true

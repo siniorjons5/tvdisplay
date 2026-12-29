@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TVDisplayHost", "src\TVDisplayHost\TVDisplayHost.csproj", "{8F3A1E4D-6B2C-4A9E-9D15-7C4E2B8A1F01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F3A1E4D-6B2C-4A9E-9D15-7C4E2B8A1F01}.Debug|x64.ActiveCfg = Debug|x64
+		{8F3A1E4D-6B2C-4A9E-9D15-7C4E2B8A1F01}.Debug|x64.Build.0 = Debug|x64
+		{8F3A1E4D-6B2C-4A9E-9D15-7C4E2B8A1F01}.Release|x64.ActiveCfg = Release|x64
+		{8F3A1E4D-6B2C-4A9E-9D15-7C4E2B8A1F01}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D7C9E2A-4F8B-4E1C-A562-9B0D3F6E8A12}
+	EndGlobalSection
+EndGlobal

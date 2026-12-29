@@ -1,0 +1,21 @@
+<Window x:Class="TVDisplayHost.Views.DisplayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:TVDisplayHost.Controls"
+        Title="TV Display Host — Output"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        WindowStartupLocation="Manual"
+        Background="#080C14"
+        AllowsTransparency="False"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        KeyDown="OnWindowKeyDown"
+        MouseDoubleClick="OnWindowMouseDoubleClick">
+    <Grid Background="#080C14">
+        <controls:DisplayContentHost x:Name="ContentHost"
+                                     ContentItem="{Binding CurrentContent}"
+                                     TargetMonitor="{Binding TargetMonitor}" />
+    </Grid>
+</Window>
